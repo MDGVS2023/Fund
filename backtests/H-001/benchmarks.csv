@@ -1,0 +1,4 @@
+benchmark,what,period,start,end,sharpe,sharpe_before_costs,cagr,max_drawdown,trades,turnover_per_day,avg_gross,days,total_return,ann_vol,cost_per_side,strategy_sha,data_hash,time,corr_with_rule,beta_of_rule_to_it
+rule,"H-001 base rule, cross-check of test 1",in-sample,2012-01-03,2021-12-30,0.122,0.17,0.0061,-0.2659,4501,0.013,1.0,2516,0.0623,0.0691,0.001,05010859,c98b3b5f,2026-12-31 18:41,1.0,1.0
+always_long,"same sizing and sleeves, sign forced to +1 for every eligible ETF",in-sample,2012-01-03,2021-12-30,0.611,0.615,0.0603,-0.264,4501,0.0018,1.0,2516,0.7936,0.1048,0.001,05010859,c98b3b5f,2026-12-31 18:41,-0.029,-0.019
+spy_held,SPY at weight 1.0 throughout,in-sample,2012-01-03,2021-12-30,1.067,1.067,0.1627,-0.3205,0,0.0,1.0,2516,3.5046,0.1523,0.001,05010859,c98b3b5f,2026-12-31 18:41,0.045,0.021

@@ -1,0 +1,10 @@
+benchmark,what,period,start,end,cost_per_side,sharpe,sharpe_before_costs,cagr,max_drawdown,trades,turnover_per_day,avg_gross,days,total_return,mean_bp,n_days,sd_bp,diff_bp,se_diff_bp,t_stat,data_hash
+rule,base rule T-3..T+3 (cross-check of test 1),in-sample,2012-01-03,2021-12-30,0.001,0.402,0.686,0.031,-0.1245,240.0,0.0954,0.333,2516.0,0.3566,,,,,,,c98b3b5f
+spy_held,SPY at weight 1.0 on every row,in-sample,2012-01-03,2021-12-30,0.001,1.067,1.067,0.1627,-0.3205,0.0,0.0,1.0,2516.0,3.5046,,,,,,,c98b3b5f
+mirror,SPY on every row the rule is out,in-sample,2012-01-03,2021-12-30,0.001,0.633,0.823,0.0748,-0.3044,240.0,0.0954,0.667,2516.0,1.0549,,,,,,,c98b3b5f
+inside_open_to_open,"mean daily SPY return, open to open, inside, no costs",in-sample,2012-01-03,2021-12-30,,,,,,,,,,,6.94,837,92.5,0.74,3.99,0.19,c98b3b5f
+outside_open_to_open,"mean daily SPY return, open to open, outside, no costs",in-sample,2012-01-03,2021-12-30,,,,,,,,,,,6.2,1679,97.7,,,,c98b3b5f
+all_days_open_to_open,"mean daily SPY return, open to open, all days, no costs",in-sample,2012-01-03,2021-12-30,,,,,,,,,,,6.45,2516,96.0,,,,c98b3b5f
+inside_close_to_close,"mean daily SPY return, close to close, inside, no costs",in-sample,2012-01-03,2021-12-31,,,,,,,,,,,9.0,837,98.3,3.65,4.23,0.86,c98b3b5f
+outside_close_to_close,"mean daily SPY return, close to close, outside, no costs",in-sample,2012-01-03,2021-12-31,,,,,,,,,,,5.35,1680,103.1,,,,c98b3b5f
+all_days_close_to_close,"mean daily SPY return, close to close, all days, no costs",in-sample,2012-01-03,2021-12-31,,,,,,,,,,,6.56,2517,101.5,,,,c98b3b5f

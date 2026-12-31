@@ -15,43 +15,49 @@
     {
       "id": "H-001",
       "name": "ETF trend, 12-month time-series momentum, long/short",
-      "stage": "backtest",
-      "owner": "BACKTEST",
+      "stage": "idea",
+      "owner": "IDEAS",
       "inputs": [
         "ideas/H-001.md",
-        "data/clean hash c98b3b5f"
+        "data/clean hash c98b3b5f",
+        "backtests/H-001/report.md"
       ],
       "output": "backtests/H-001/report.md",
       "gate": "G2 out-of-sample holds after costs",
-      "status": "waiting for first test",
-      "failed_gates": 0,
+      "status": "failed G2 in-sample on 2026-12-31 (first failure): Sharpe after costs 0.122 against 0.7, neighbours 126 and 315 below half of base; out-of-sample NOT opened; 5 of 20 parameter sets used. Back to IDEAS once: rework with a reason that does not come from the results table, or drop. A second gate failure retires it.",
+      "failed_gates": 1,
       "alloc": null,
       "paper_start": null,
       "history": [
         "2026-12-31 idea written (ideas/H-001.md)",
         "2026-12-31 data: all 39 traded ETFs and SHY are in the clean file through 2026-12-31 (XLRE from 2015-10-08, XLC from 2018-06-19, INDA from 2012-02-03); none is in jumps.csv; G1 passed on hash c98b3b5f",
-        "2026-12-31 moved to backtest"
+        "2026-12-31 moved to backtest",
+        "2026-12-31 RUN 2 backtest: 15 tests, 5 parameter sets, probe passed, in-sample Sharpe 0.122 (0.170 before costs), max drawdown -26.59%, 4,501 trades; always-long with the same sizing 0.611, SPY held 1.067 (backtests/H-001/report.md)",
+        "2026-12-31 PM opened the report and recomputed 0.122 from backtests/H-001/runs/001_is.csv; G2 FAILED in-sample (failure 1 of 2); out-of-sample not opened; moved backtest -> idea"
       ]
     },
     {
       "id": "H-002",
       "name": "Turn-of-month cash cycle in SPY",
-      "stage": "backtest",
-      "owner": "BACKTEST",
+      "stage": "idea",
+      "owner": "IDEAS",
       "inputs": [
         "ideas/H-002.md",
-        "data/clean hash c98b3b5f"
+        "data/clean hash c98b3b5f",
+        "backtests/H-002/report.md"
       ],
       "output": "backtests/H-002/report.md",
       "gate": "G2 out-of-sample holds after costs",
-      "status": "waiting for first test",
-      "failed_gates": 0,
+      "status": "failed G2 in-sample on 2026-12-31 (first failure): Sharpe after costs 0.402 against 0.7, neighbour last_held 1 (0.134) below half of base; out-of-sample NOT opened; 9 of 20 parameter sets used. Back to IDEAS once: rework with a reason that does not come from the results table, or drop. A second gate failure retires it.",
+      "failed_gates": 1,
       "alloc": null,
       "paper_start": null,
       "history": [
         "2026-12-31 idea written (ideas/H-002.md)",
         "2026-12-31 data: SPY is in the clean file 2010-01-04 to 2026-12-31; G1 passed on hash c98b3b5f",
-        "2026-12-31 moved to backtest"
+        "2026-12-31 moved to backtest",
+        "2026-12-31 RUN 2 backtest: 19 tests, 9 parameter sets, probe passed, in-sample Sharpe 0.402 (0.686 before costs), max drawdown -12.45%, 240 trades; SPY held 1.067, mirror rule 0.633; inside-window against outside-window daily return differs by 0.74 bp open to open (t 0.19) (backtests/H-002/report.md)",
+        "2026-12-31 PM opened the report and recomputed 0.402 from backtests/H-002/runs/001_is.csv; G2 FAILED in-sample (failure 1 of 2); out-of-sample not opened; moved backtest -> idea"
       ]
     },
     {

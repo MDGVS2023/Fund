@@ -1,0 +1,4 @@
+part,date,difference,explained_by
+in-sample dates,2012-10-29,"scheduled by the rules, no SPY bar",Hurricane Sandy
+in-sample dates,2012-10-30,"scheduled by the rules, no SPY bar",Hurricane Sandy
+in-sample dates,2018-12-05,"scheduled by the rules, no SPY bar","National Day of Mourning, President George H. W. Bush"
