@@ -1,0 +1,15 @@
+{
+  "name": "Quant Fund (paper)",
+  "account": "paper",
+  "paper_capital": 100000,
+  "currency": "USD",
+  "markets": "US equities, small, mid and large cap, plus some international names (US-listed foreign companies and country ETFs)",
+  "time_zone": "America/New_York",
+  "runs": {"run_1": "18:30", "run_2": "01:00", "run_3": "06:45", "journal": "07:30"},
+  "data_start": "2010-01-01",
+  "costs": {"fee_per_side": 0.0005, "slippage_per_side": 0.0005},
+  "tools_allowed": ["python", "pandas", "numpy", "pyarrow", "yfinance"],
+  "paid_tools": "never without asking the owner first",
+  "max_strategies_on_paper_first_30_days": 2,
+  "started": "2026-12-31"
+}

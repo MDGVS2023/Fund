@@ -1,0 +1,1650 @@
+ticker,name,sector,group,source,status,added
+MMM,3M,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AOS,A. O. Smith,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ABT,Abbott Laboratories,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ABBV,AbbVie,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ACN,Accenture,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ADBE,Adobe Inc.,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AMD,Advanced Micro Devices,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AFL,Aflac,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+A,Agilent Technologies,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+APD,Air Products,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ABNB,Airbnb,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AKAM,Akamai Technologies,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ALB,Albemarle Corporation,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ALGN,Align Technology,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ALLE,Allegion,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LNT,Alliant Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ALL,Allstate,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GOOGL,Alphabet Inc. (Class A),Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GOOG,Alphabet Inc. (Class C),Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MO,Altria,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AMZN,Amazon,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AMCR,Amcor,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AEE,Ameren,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AEP,American Electric Power,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AXP,American Express,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AIG,American International Group,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AMT,American Tower,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AWK,American Water Works,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AMP,Ameriprise Financial,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AME,Ametek,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AMGN,Amgen,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+APH,Amphenol,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ADI,Analog Devices,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AON,Aon plc,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+APA,APA Corporation,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+APO,Apollo Global Management,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AAPL,Apple Inc.,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AMAT,Applied Materials,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+APP,AppLovin,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+APTV,Aptiv,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ACGL,Arch Capital Group,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ADM,Archer Daniels Midland,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ARES,Ares Management,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ANET,Arista Networks,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AJG,Arthur J. Gallagher & Co.,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AIZ,Assurant,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+T,AT&T,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ATO,Atmos Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ADSK,Autodesk,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ADP,Automatic Data Processing,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AZO,AutoZone,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AVY,Avery Dennison,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AXON,Axon Enterprise,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BKR,Baker Hughes,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BALL,Ball Corporation,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BAC,Bank of America,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BAX,Baxter International,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BDX,Becton Dickinson,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BRK-B,Berkshire Hathaway,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BBY,Best Buy,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BIIB,Biogen,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BLK,BlackRock,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BX,Blackstone Inc.,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+XYZ,"Block, Inc.",Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BE,Bloom Energy,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BNY,BNY Mellon,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BA,Boeing,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BKNG,Booking Holdings,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BSX,Boston Scientific,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BMY,Bristol Myers Squibb,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AVGO,Broadcom,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BR,Broadridge Financial Solutions,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BRO,Brown & Brown,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BF-B,Brown–Forman,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BG,Bunge Global,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BXP,"BXP, Inc.",Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CHRW,C.H. Robinson,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CDNS,Cadence Design Systems,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CPT,Camden Property Trust,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+COF,Capital One,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CAH,Cardinal Health,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CCL,Carnival Corporation,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CARR,Carrier Global,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CVNA,Carvana,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CASY,Casey's,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CAT,Caterpillar Inc.,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CBOE,Cboe Global Markets,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CBRE,CBRE Group,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CDW,CDW Corporation,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+COR,Cencora,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CNC,Centene Corporation,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CNP,CenterPoint Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CF,CF Industries,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CRL,Charles River Laboratories,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SCHW,Charles Schwab Corporation,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CHTR,Charter Communications,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LNG,Cheniere Energy,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CVX,Chevron Corporation,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CMG,Chipotle Mexican Grill,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CB,Chubb Limited,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CHD,Church & Dwight,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CIEN,Ciena,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CI,Cigna,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CINF,Cincinnati Financial,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CTAS,Cintas,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CSCO,Cisco,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+C,Citigroup,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CFG,Citizens Financial Group,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CLX,Clorox,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CME,CME Group,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CMS,CMS Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KO,Coca-Cola Company (The),Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CTSH,Cognizant,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+COHR,Coherent Corp.,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+COIN,Coinbase,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CL,Colgate-Palmolive,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CMCSA,Comcast,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FIX,Comfort Systems USA,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+COP,ConocoPhillips,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ED,Consolidated Edison,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+STZ,Constellation Brands,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CEG,Constellation Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+COO,Cooper Companies (The),Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CPRT,Copart,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GLW,Corning Inc.,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CPAY,Corpay,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CSGP,CoStar Group,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+COST,Costco,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CRH,CRH plc,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CRWD,CrowdStrike,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CCI,Crown Castle,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CSX,CSX Corporation,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CMI,Cummins,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CVS,CVS Health,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DHR,Danaher Corporation,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DRI,Darden Restaurants,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DDOG,Datadog,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DVA,DaVita,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DECK,Deckers Brands,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DE,Deere & Company,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DELL,Dell Technologies,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DAL,Delta Air Lines,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DVN,Devon Energy,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DXCM,Dexcom,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FANG,Diamondback Energy,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DLR,Digital Realty,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DG,Dollar General,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DLTR,Dollar Tree,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+D,Dominion Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DPZ,Domino's,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DASH,DoorDash,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DOV,Dover Corporation,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DOW,Dow Inc.,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DHI,D. R. Horton,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DTE,DTE Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DUK,Duke Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DD,DuPont,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ETN,Eaton Corporation,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EBAY,eBay Inc.,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ECHO,EchoStar,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ECL,Ecolab,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EIX,Edison International,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EW,Edwards Lifesciences,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ELV,Elevance Health,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EME,Emcor,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EMR,Emerson Electric,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ETR,Entergy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EOG,EOG Resources,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EQT,EQT Corporation,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EFX,Equifax,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EQIX,Equinix,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ERIE,Erie Indemnity,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ESS,Essex Property Trust,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EL,Estée Lauder Companies (The),Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EG,Everest Group,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EVRG,Evergy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+P,Everpure,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ES,Eversource Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EXC,Exelon,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EXE,Expand Energy,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EXPE,Expedia Group,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EXPD,Expeditors International,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+EXR,Extra Space Storage,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+XOM,ExxonMobil,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FFIV,"F5, Inc.",Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FDS,FactSet,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FICO,Fair Isaac,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FAST,Fastenal,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FRT,Federal Realty Investment Trust,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FDX,FedEx,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FDXF,FedEx Freight,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FERG,Ferguson Enterprises,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FIS,Fidelity National Information Services,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FITB,Fifth Third Bancorp,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FSLR,First Solar,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FE,FirstEnergy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FISV,Fiserv,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FLEX,Flex Ltd.,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+F,Ford Motor Company,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FTNT,Fortinet,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FTV,Fortive,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FOXA,Fox Corporation (Class A),Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FOX,Fox Corporation (Class B),Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+BEN,Franklin Resources,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+FCX,Freeport-McMoRan,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GRMN,Garmin,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IT,Gartner,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GE,GE Aerospace,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GEHC,GE HealthCare,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GEV,GE Vernova,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GEN,Gen Digital,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GNRC,Generac,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GD,General Dynamics,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GIS,General Mills,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GM,General Motors,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GPC,Genuine Parts Company,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GILD,Gilead Sciences,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GPN,Global Payments,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GL,Globe Life,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GDDY,GoDaddy,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GS,Goldman Sachs,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HAL,Halliburton,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HIG,Hartford (The),Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HAS,Hasbro,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HCA,HCA Healthcare,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DOC,Healthpeak Properties,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HSIC,Henry Schein,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HSY,Hershey Company (The),Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HPE,Hewlett Packard Enterprise,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HLT,Hilton Worldwide,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HD,Home Depot (The),Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HONA,Honeywell Aerospace,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HON,Honeywell Technologies,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HRL,Hormel Foods,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HST,Host Hotels & Resorts,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HWM,Howmet Aerospace,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HPQ,HP Inc.,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HUBB,Hubbell Incorporated,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HUM,Humana,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HBAN,Huntington Bancshares,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HII,Huntington Ingalls Industries,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IBM,IBM,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IEX,IDEX Corporation,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IDXX,Idexx Laboratories,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ITW,Illinois Tool Works,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ILMN,"Illumina, Inc.",Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+INCY,Incyte,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IR,Ingersoll Rand,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PODD,Insulet Corporation,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+INTC,Intel,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IBKR,Interactive Brokers,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ICE,Intercontinental Exchange,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IFF,International Flavors & Fragrances,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IP,International Paper,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+INTU,Intuit,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ISRG,Intuitive Surgical,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IVZ,Invesco,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+INVH,Invitation Homes,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IQV,IQVIA,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+IRM,Iron Mountain,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+JBHT,J.B. Hunt,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+JBL,Jabil,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+JKHY,Jack Henry & Associates,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+J,Jacobs Solutions,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+JNJ,Johnson & Johnson,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+JCI,Johnson Controls,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+JPM,JPMorgan Chase,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KDP,Keurig Dr Pepper,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KEY,KeyCorp,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KEYS,Keysight Technologies,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KMB,Kimberly-Clark,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KIM,Kimco Realty,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KMI,Kinder Morgan,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KKR,KKR & Co.,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KLAC,KLA Corporation,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KHC,Kraft Heinz,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+KR,Kroger,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LHX,L3Harris,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LH,Labcorp,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LRCX,Lam Research,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LVS,Las Vegas Sands,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LDOS,Leidos,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LEN,Lennar,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LII,Lennox International,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LLY,Lilly (Eli),Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LIN,Linde plc,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LYV,Live Nation Entertainment,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LMT,Lockheed Martin,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+L,Loews Corporation,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LOW,Lowe's,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LULU,Lululemon Athletica,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LITE,Lumentum,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LYB,LyondellBasell,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MTB,M&T Bank,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MPC,Marathon Petroleum,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MAR,Marriott International,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MRSH,Marsh McLennan,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MLM,Martin Marietta Materials,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MRVL,Marvell Technology,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MAS,Masco,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MA,Mastercard,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MKC,McCormick & Company,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MCD,McDonald's,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MCK,McKesson,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MDT,Medtronic,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MRK,Merck & Co.,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+META,Meta Platforms,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MET,MetLife,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MTD,Mettler Toledo,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MGM,MGM Resorts,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MCHP,Microchip Technology,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MU,Micron Technology,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MSFT,Microsoft,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MAA,Mid-America Apartment Communities,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MRNA,Moderna,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MDLZ,Mondelez International,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MPWR,Monolithic Power Systems,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MNST,Monster Beverage,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MCO,Moody's Corporation,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MS,Morgan Stanley,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MSI,Motorola Solutions,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+MSCI,MSCI,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NDAQ,"Nasdaq, Inc.",Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NTAP,NetApp,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NFLX,Netflix,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NEM,Newmont,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NWSA,News Corp (Class A),Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NWS,News Corp (Class B),Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NEE,NextEra Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NKE,"Nike, Inc.",Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NI,NiSource,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NDSN,Nordson Corporation,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NSC,Norfolk Southern,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NTRS,Northern Trust,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NOC,Northrop Grumman,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NRG,NRG Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NUE,Nucor,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NVDA,Nvidia,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NVR,"NVR, Inc.",Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NXPI,NXP Semiconductors,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ORLY,O'Reilly Automotive,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+OXY,Occidental Petroleum,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+OKTA,"Okta, Inc.",Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ODFL,Old Dominion,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+OMC,Omnicom Group,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ON,ON Semiconductor,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+OKE,Oneok,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ORCL,Oracle Corporation,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+OTIS,Otis Worldwide,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PCAR,Paccar,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PKG,Packaging Corporation of America,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PLTR,Palantir Technologies,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PANW,Palo Alto Networks,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PH,Parker Hannifin,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PAYX,Paychex,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PYPL,PayPal,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PNR,Pentair,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PEP,PepsiCo,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PFE,Pfizer,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PCG,PG&E Corporation,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PM,Philip Morris International,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PSX,Phillips 66,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PNW,Pinnacle West Capital,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PNC,PNC Financial Services,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PPG,PPG Industries,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PPL,PPL Corporation,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PFG,Principal Financial Group,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PG,Procter & Gamble,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PGR,Progressive Corporation,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PLD,Prologis,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PRU,Prudential Financial,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PTC,PTC Inc.,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PEG,Public Service Enterprise Group,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PSA,Public Storage,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PHM,PulteGroup,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+Q,Qnity Electronics,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+QCOM,Qualcomm,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+PWR,Quanta Services,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DGX,Quest Diagnostics,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RL,Ralph Lauren Corporation,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RJF,Raymond James Financial,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RDDT,Reddit,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+O,Realty Income,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+REG,Regency Centers,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+REGN,Regeneron Pharmaceuticals,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RF,Regions Financial Corporation,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RSG,Republic Services,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RMD,ResMed,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RVTY,Revvity,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+HOOD,Robinhood Markets,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RKT,Rocket Companies,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ROK,Rockwell Automation,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ROIV,Roivant Sciences,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ROL,"Rollins, Inc.",Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ROP,Roper Technologies,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ROST,Ross Stores,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RCL,Royal Caribbean Group,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+RTX,RTX Corporation,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SPGI,S&P Global,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+CRM,Salesforce,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SNDK,Sandisk,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SBAC,SBA Communications,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SLB,Schlumberger,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+STX,Seagate Technology,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SRE,Sempra,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+NOW,ServiceNow,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SN,SharkNinja,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SHW,Sherwin-Williams,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SPG,Simon Property Group,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SKYD,Skydance,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SWKS,Skyworks Solutions,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SJM,J.M. Smucker Company (The),Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SW,Smurfit Westrock,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SNA,Snap-on,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SOLV,Solventum,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SO,Southern Company,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+LUV,Southwest Airlines,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SWK,Stanley Black & Decker,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SBUX,Starbucks,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+STT,State Street Corporation,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+STLD,Steel Dynamics,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+STE,Steris,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SYK,Stryker Corporation,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SMCI,Supermicro,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SYF,Synchrony Financial,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SNPS,Synopsys,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+SYY,Sysco,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TMUS,T-Mobile US,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TROW,T. Rowe Price,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TTWO,Take-Two Interactive,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TPR,"Tapestry, Inc.",Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TRGP,Targa Resources,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TGT,Target Corporation,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TEL,TE Connectivity,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TDY,Teledyne Technologies,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TER,Teradyne,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TSLA,"Tesla, Inc.",Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TXN,Texas Instruments,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TPL,Texas Pacific Land Corporation,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TXT,Textron,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TMO,Thermo Fisher Scientific,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TJX,TJX Companies,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TKO,TKO Group Holdings,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TSCO,Tractor Supply,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TT,Trane Technologies,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TDG,TransDigm Group,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TRV,Travelers Companies (The),Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TRMB,Trimble Inc.,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TFC,Truist Financial,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TWLO,Twilio,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TYL,Tyler Technologies,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+TSN,Tyson Foods,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+USB,U.S. Bancorp,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+UBER,Uber,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+UDR,"UDR, Inc.",Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ULTA,Ulta Beauty,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+UNP,Union Pacific Corporation,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+UAL,United Airlines Holdings,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+UPS,United Parcel Service,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+URI,United Rentals,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+UNH,UnitedHealth Group,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+UHS,Universal Health Services,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VLO,Valero Energy,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VEEV,Veeva Systems,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VTR,Ventas,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VLTO,Veralto,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VRSN,Verisign,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VRSK,Verisk Analytics,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VZ,Verizon,Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VRTX,Vertex Pharmaceuticals,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VRT,Vertiv,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VTRS,Viatris,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VICI,Vici Properties,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+V,Visa Inc.,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VST,Vistra Corp.,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VMRK,Vivmark Residential,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VMC,Vulcan Materials Company,Materials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+VYLR,Vylor,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WRB,W. R. Berkley Corporation,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+GWW,W. W. Grainger,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WAB,Wabtec,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WMT,Walmart,Consumer Staples,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+DIS,Walt Disney Company (The),Communication Services,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WM,Waste Management,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WAT,Waters Corporation,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WEC,WEC Energy Group,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WFC,Wells Fargo,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WELL,Welltower,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WST,West Pharmaceutical Services,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WDC,Western Digital,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WY,Weyerhaeuser,Real Estate,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WMB,Williams Companies,Energy,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WTW,Willis Towers Watson,Financials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WDAY,"Workday, Inc.",Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+WYNN,Wynn Resorts,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+XEL,Xcel Energy,Utilities,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+XYL,Xylem Inc.,Industrials,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+YUM,Yum! Brands,Consumer Discretionary,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ZBRA,Zebra Technologies,Information Technology,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ZBH,Zimmer Biomet,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+ZTS,Zoetis,Health Care,large,"S&P 500 list (github.com/datasets, fetched 2026-12-30)",active,2026-12-30
+AA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AAL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AAON,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ACI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ACM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ADC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AEIS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AFG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AGCO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AGNC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AHR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AIT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALGM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALLY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALSN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALV,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMKR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ANF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+APG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+APPF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ARMK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ARW,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ARWR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ASB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ASH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ATI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ATR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AVAV,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AVNT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AVT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AVTR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AXTA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AYI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BAH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BBWI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BCO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BDC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BHF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BILL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BIO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BJ,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BMRN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BRKR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BROS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BRX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BSY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BTSG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BURL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BWA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BWXT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BYD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CACI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CAR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CART,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CAVA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CBSH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CBT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CCK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CDE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CDP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CELH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CFR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CGNX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CHDN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CHE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CHH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CHRD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CHWY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CHYM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CLF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CLH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CMC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+COKE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+COLB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+COLM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CORT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRBG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CROX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRUS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CSL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CTRE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CTVA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CUBE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CUZ,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CVLT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CW,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CXT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CYTK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DAR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DBX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DCI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DINO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DKS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DLB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DOCN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DOCS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DOCU,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DTM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DUOL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EAT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EEFT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EGP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EHC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ELAN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ELF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ELS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ENS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ENSG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ENTG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EPR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EQH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ESAB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ESNT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EVR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EWBC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EXEL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EXLS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EXP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EXPO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FAF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FBIN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FCFS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FCN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FFIN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FHI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FHN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FIVE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FLG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FLR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FLS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FNB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FND,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FNF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FORM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FOUR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FTI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+G,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GAP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GATX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GBCI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GEF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GGG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GHC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GKOS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GLPI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GME,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GMED,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GNTX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GPK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GWRE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GXO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+H,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HAE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HALO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HGV,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HIMS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HLI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HLNE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HOG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HOMB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HQY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HRB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HUBS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HWC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HXL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HZN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IBOC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IDA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IDCC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IESC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+INGR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IPGP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IRT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ITT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JAZZ,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JEF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JHX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JLL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KBH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KEX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KNF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KNSL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KNX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KRC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KRG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KRYS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KTOS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LAD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LAMR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LEA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LECO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LFUS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LIVN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LNTH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LOPE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LPX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LSCC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LSTR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LTH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+M,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MANH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MAT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MEDP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MIDD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MKSI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MLI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MMS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MOG-A,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MOH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MORN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MSA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MSM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTDR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTSI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTZ,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MUR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MUSA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MZTI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NBIX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NEU,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NFG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NJR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NLY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NNN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NOV,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NOVT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NTNX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NVST,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NVT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NXST,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NXT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NYT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OGE,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OGS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OHI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OLED,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OLLI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ONB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ONTO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OPCH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ORA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ORI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OSK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OVV,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OZK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PAG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PATH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PAYC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PBF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PCTY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PEGA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PEN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PFGC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PII,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PINS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PLNT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PNFP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+POR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+POST,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PPC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PSN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PVH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+QLYS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+R,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RBA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RBC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+REXR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RGA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RGEN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RGLD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RIG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RLI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RMBS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RNR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RPM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RRC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RRX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RYAN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RYN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SAIA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SAIC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SANM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SARO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SBRA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SCI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SEIC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SFM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SGI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SHC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SIGI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SIRI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SITM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SLAB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SLGN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SLM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SMG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SMTC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SNX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SOLS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SON,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SPXC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SSB,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SSD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SSNC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ST,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+STAG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+STRL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+STWD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SUI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SWX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SYNA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TEX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TGTX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+THC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+THG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+THO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TKR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TLN,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TNL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TOL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TOST,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TREX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TRU,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TTC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TTEK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TTMI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TXCP,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TXNM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TXRH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UBSI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UFPI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UGI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ULS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UMBF,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UNM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+USFD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UTHR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VFC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VIAV,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VICR,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VLY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VMI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VNO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VNOM,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VNT,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VOYA,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VVV,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WAL,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WCC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WEX,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WFRD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WH,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WING,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WLK,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WMG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WMS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WPC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WSO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WTFC,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WTRG,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WTS,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WWD,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+XPO,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+XRAY,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+YETI,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ZION,,,mid,S&P 400 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AAMI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AAP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AAT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ABCB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ABG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ABM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ACAD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ACHC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ACIW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ACLS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ACMR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ACT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ADAM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ADEA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ADIG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ADMA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ADNT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ADT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ADUS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AEO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AESI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AGNT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AGO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AGX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AGYS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AHCO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AIN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AIR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AKR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALGT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALHC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALKS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ALRM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMPH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMRX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMSF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AMTM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ANDE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ANIP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AORT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AOSL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+APAM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+APLE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+APOG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ARCB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ARLO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AROC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ARR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ASO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ASTE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ASTH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ATEN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ATMU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AUB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AVA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AVPT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AWI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AWR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AZTA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+AZZ,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BANC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BANF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BANR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BBT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BCC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BCPC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BFAM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BFH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BFS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BGC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BHE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BJRI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BKE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BKU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BLKB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BMI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BNL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BOH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BOOT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BOX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BRC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BTU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+BXMT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CACC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CAG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CAKE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CALM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CALX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CALY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CARG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CASH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CATY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CBRL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CBU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CCOI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CCS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CENT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CENTA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CENX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CERT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CFFN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CHCO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CHEF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CLSK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNMD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNXC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CNXN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+COCO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+COHU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+COLL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CON,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+COTY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CPB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CPF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CPK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRGY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRSR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CRVL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CSR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CSW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CTS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CUBI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CURB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CVBF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CVCO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CVI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CVSA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CWEN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CWK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CWST,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CWT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CXM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CXW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+CZR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DAN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DAVE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DBD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DCH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DCOM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DEA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DEI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DFH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DFIN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DGII,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DIOD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DLX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DMC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DNOW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DORM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DRH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DV,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DXC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+DXPE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EBC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ECG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ECPG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EFC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EFOR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EGBN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EIG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EMN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ENOV,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ENPH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ENR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ENVA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EPAC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EPAM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EPC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EPRT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ESE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ESI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ETSY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EVTC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EXTR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EYE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+EZPW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FBK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FBNC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FBP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FBRT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FCF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FCPT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FELE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FFBC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FHB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FIBK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FIVN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FIZZ,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FLO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FMC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FOXF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FRSH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FRPT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FSS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FTDR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FTRE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FUL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FULT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+FUN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GBX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GEO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GFF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GIII,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GNL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GNW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GOLF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GPI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GPOR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GRBK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GSHD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GTES,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GTM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GTY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+GVA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HAFC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HASI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HAYW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HCC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HCI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HCSG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HFWA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HHH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HIW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HLIT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HLX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HMN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HNI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HOPE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HRMY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HSTM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HTH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HTLD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HTO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HUBG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HURN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HWKN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+HZO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IART,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IBP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ICHR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ICUI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IIPR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+INDB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+INGM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+INSP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+INSW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+INVA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+INVX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IOSP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IPAR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IRDM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ITGR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ITRI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+IVT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JBGS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JBLU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JBSS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JBTM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JJSF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JOE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+JXN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KAI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KALU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KFY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KGS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KLIC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KMPR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KMT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KMX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KNTK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KOP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KRMN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KSS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KTB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+KWR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LAUR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LAZ,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LBRT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LCII,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LEU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LFST,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LGIH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LIF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LGND,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LKFN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LKQ,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LMAT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LNC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LNN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LOAR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LPG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LQDA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LQDT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LRN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LTC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LUMN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LYFT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LZ,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+LZB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MAC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MAN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MARA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MATW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MATX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MBC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MBGL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MBIN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MCRI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MCY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MDU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MFP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MGEE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MGRC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MGY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MHK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MHO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MIR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MKTX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MLKN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MMI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MMSI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MPT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MRCY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MRP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MRTN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MSEX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MSGK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MSGR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTCH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTRN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTUS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MTX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MWA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MXL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+MYRG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NABL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NATL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NAVI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NBHC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NBTB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NEO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NEOG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NGVT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NHC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NHI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NIC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NMIH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NOG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NPK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NPO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NSIT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NSP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NSSC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NTCT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NTST,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NWBI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NWL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NWN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+NXRT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OFG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OGN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OII,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OLN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OMCL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OPLN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OSIS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OSW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OTTR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+OUT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PAHC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PARR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PAYO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PATK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PBH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PBI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PDFS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PEB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PECO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PENG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PENN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PFBC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PFS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PGNY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PHIN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PIPR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PJT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PLAB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PLMR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PLUS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PLXS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PMT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+POOL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+POWI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+POWL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PPLI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRDO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRGO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRGS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRIM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRKS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRLB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRSU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PRVA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PSMT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PTCT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PTEN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PTGX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PTON,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+PZZA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+QDEL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+QNST,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+QTWO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RAL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RCUS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RDN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RDNT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RELY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RES,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+REYN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+REX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+REZI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RHI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RHP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RITM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RNG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RNST,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ROAD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ROCK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ROG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RRR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RSI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RUN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RUSHA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RUSHB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+RXO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SAFE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SABR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SAFT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SAH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SBCF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SBH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SBSI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SCHL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SCL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SCSC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SDGR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SEDG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SEI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SEZL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SFBS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SFNC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SHAK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SHEN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SHO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SHOO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SIG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SKT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SKY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SKYW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SLG,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SLVM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SMP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SMPL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SNDR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SNEX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SONO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SPHR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SPNT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SPSC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SRPT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+STAA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+STBA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+STC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+STEP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+STRA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SUPN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SXI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+SXT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TALO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TBBK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TDC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TDS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TDW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TENB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TFIN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TFX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+THRM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TILE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TMDX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TMP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TNC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TNDM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TPC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TRIP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TRMK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TRN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TRNO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TRST,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TRUP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UAA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UCB,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UCTT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UE,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UFCS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UFPT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UNF,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UNFI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UNIT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UPBD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UPWK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+URBN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+USLM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+USPH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UTI,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UTL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+UVV,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VAC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VCEL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VCTR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VCYT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VECO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VGNT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VIR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VIRT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VRRM,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VRTS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VSAT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VSEC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VSH,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VSNT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VSTS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VSXY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VTOL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VVX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+VYX,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WABC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WAFD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WAY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WDFC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WEN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WERN,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WGO,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WHD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WINA,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WK,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WKC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WLY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WOR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WRBY,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WRLD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WSBC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WSC,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WSFS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WT,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+WWW,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+XHR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+XNCR,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+XPEL,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+YELP,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+YOU,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ZD,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+ZWS,,,small,S&P 600 list (Wikipedia copy of 2026-12-28),active,2026-12-30
+TSM,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ASML,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NVO,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TM,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SONY,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SAP,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BABA,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+PDD,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+JD,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BIDU,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NTES,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+HSBC,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+UL,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+AZN,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+GSK,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BP,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SHEL,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TTE,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+RIO,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BHP,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+VALE,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+PBR,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ITUB,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BBD,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+INFY,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+WIT,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+HDB,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+IBN,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SHOP,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+RY,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TD,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CNQ,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ENB,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CP,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CNI,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SU,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NVS,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+UBS,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+DEO,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BTI,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SNY,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+STLA,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+HMC,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+MUFG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SMFG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+MFG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TAK,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NU,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+MELI,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SE,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+GRAB,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CPNG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ARM,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SPOT,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ABEV,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+FMX,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+AMX,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CX,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+E,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+EQNR,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ING,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SAN,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BBVA,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+LYG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BCS,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NWG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+DB,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+PHG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NOK,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ERIC,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TEF,,,intl,hand-picked US-listed foreign companies (seed list),no_data,2026-12-30
+VOD,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+RELX,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BMO,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BNS,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CM,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+MFC,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TRI,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NGG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BUD,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TEVA,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CHKP,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NICE,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+KB,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SHG,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+PKX,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+LI,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+NIO,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+XPEV,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TCOM,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BEKE,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+YUMC,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ZTO,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+UMC,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ASX,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CHT,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+GFI,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+AU,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SCCO,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+BAP,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+GGAL,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+YPF,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+TS,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+LOGI,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+STM,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+RACE,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+CCEP,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+ALC,,,intl,hand-picked US-listed foreign companies (seed list),active,2026-12-30
+SPY,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+QQQ,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+IWM,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+MDY,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+IJR,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+DIA,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EFA,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EEM,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+VEA,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+VWO,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWJ,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWG,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWU,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWC,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWA,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWT,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWY,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+FXI,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+INDA,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWZ,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+EWW,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+TLT,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+IEF,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+SHY,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+HYG,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+LQD,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+GLD,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+SLV,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+USO,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLK,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLF,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLE,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLV,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLI,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLY,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLP,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLU,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLB,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLRE,,,etf,hand-picked ETFs (seed list),active,2026-12-30
+XLC,,,etf,hand-picked ETFs (seed list),active,2026-12-30

@@ -1,0 +1,6 @@
+{
+  "note": "One record per strategy: stage, owner, gate, next step. Only the PM edits this file.",
+  "stages": ["idea", "data", "backtest", "risk", "paper", "passed-paper", "retiring", "retired"],
+  "next_id": 1,
+  "strategies": []
+}

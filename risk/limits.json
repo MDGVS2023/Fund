@@ -1,0 +1,11 @@
+{
+  "note": "Only the owner changes this file. null = no limit set (the owner chose none on 2026-12-30): RISK reports the number but does not block. Values are fractions: 0.05 = 5%.",
+  "account": "paper",
+  "max_position": null,
+  "max_sector": null,
+  "leverage": null,
+  "daily_stop": null,
+  "kill_switch": null,
+  "max_corr": null,
+  "max_volume": null
+}

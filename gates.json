@@ -1,0 +1,27 @@
+{
+  "note": "Only the owner changes this file. The PM applies it as written and never loosens it.",
+  "G1_data_clean": {
+    "checks_ready": true,
+    "manifest_verifies": true,
+    "survivor_bias_warning": "does not block, but must be repeated in every backtest report"
+  },
+  "G2_out_of_sample_holds": {
+    "lookahead_probe": "passed",
+    "min_trades_in_sample": 100,
+    "min_sharpe_in_sample_after_costs": 0.7,
+    "min_sharpe_out_of_sample_after_costs": 0.4,
+    "min_oos_to_is_sharpe_ratio": 0.5,
+    "max_oos_drawdown_vs_is_drawdown": 1.5,
+    "max_parameter_sets_tried": 20,
+    "neighbours": "the two nearest parameter values on each side must keep in-sample Sharpe above half of the chosen one"
+  },
+  "G3_fits_risk_limits": {
+    "rule": "every limit in risk/limits.json that is set must pass on the backtest positions. Limits that are null are reported, not enforced."
+  },
+  "G4_paper": {
+    "min_calendar_days_on_paper": 30,
+    "rule": "inside every set limit for the whole period, and paper Sharpe not below zero",
+    "after": "stage becomes passed-paper and waits for the owner. No agent goes further."
+  },
+  "retry": "A strategy that fails a gate goes back once. On the second failure it is retired, with the reason, in ideas/kill_list.md."
+}
