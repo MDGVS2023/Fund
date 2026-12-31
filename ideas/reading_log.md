@@ -66,3 +66,43 @@ Dropped or held (16)
 ### Note for the PM
 - Gate G2 checks Sharpe in absolute terms. A long-only rule on today's index members, or a rule that is simply long equities part of the time, can pass it without any edge. Both ideas sent ask the backtester to report a plain benchmark beside the rule. This is a suggestion, not a change to the gates.
 - H-001 holds short positions. The backtest has no borrow cost; whether the paper ledger takes shorts was not checked by me.
+
+## 2026-12-31 (Thu) · RUN 1 · second batch (scheduled session)
+
+The scheduled 18:04 ET session repeated RUN 1 without knowing the hand-fired session had already pushed it. Its reading is kept here; IDs are renumbered to fit the pipeline (its ETF trend idea duplicated H-001 and was not kept; its two other ideas are H-003 and H-004, held at stage idea). Some sources below are also in the first batch (the dividend month pages). All pages were read through a fetch tool that returns a summary; figures are as that tool reported them and were not checked against the originals. "Full text" means the document was opened; "abstract only" or "summary page" means just that.
+
+### Read
+
+- "Time series momentum" · Moskowitz, Ooi, Pedersen · 2012, J. Financial Economics · https://fairmodel.econ.yale.edu/ec439/jpde.pdf · full text (last ~4% of the file not read) · the sign of an instrument's past 12-month excess return predicts next month's return across 58 futures, 1985-2009, sized at 40%/volatility; lasts about a year then partly reverses; speculators gain from hedgers. → ETF trend; the first session's H-001 already covers it, so this session's copy was not kept
+- Same paper, abstract page · https://econpapers.repec.org/RePEc:eee:jfinec:v:104:y:2012:i:2:p:228-250 · abstract only · confirms the above.
+- "You Can't Always Trend When You Want" · Babu, Levine, Ooi, Schroeder, Stamelos (AQR) · 2020, J. Portfolio Management · https://www.aqr.com/Insights/Research/Journal-Article/You-Cant-Always-Trend-When-You-Want · summary page only · trend following was weak in the 2010s, which they put down to unusually small market moves and not to a permanent change. → doubt for ETF trend (see H-001)
+- "The dividend month premium" · Hartzmark, Solomon · 2013, J. Financial Economics · https://econpapers.repec.org/RePEc:eee:jfinec:v:109:y:2013:i:3:p:640-660 · abstract only · stocks earn abnormal returns in months they are predicted to pay a dividend; attributed to price pressure from dividend-seeking buyers before the ex-day, with a reversal after. → H-003
+- "The Dividend Month Premium" (blog summary of the working-paper version) · Alpha Architect · 2011 · https://alphaarchitect.com/2011/10/03/dividends-can-pay-without-paying/ · full post · gives the definition (paid in month t-3, t-6, t-9 or t-12), 53 bp/month over all other firms, 37 bp over payers in other months, 41 bp for the long side, CRSP 1927-2009, all before costs; notes high-dividend stocks stopped outperforming after 1990. Secondary source. → H-003
+- "Exploiting the dividend month premium: evidence from Germany" · Kreidl, Scholz · 2021, J. Asset Management · https://link.springer.com/article/10.1057/s41260-021-00215-3 · abstract page · same effect in German HDAX stocks 2003-2017, concentrated between announcement and ex-date, reported to survive costs; no data after 2017. → H-003
+- "Decomposing Short-Term Return Reversal" · Da, Liu, Schaumburg · 2011, NY Fed Staff Report 513 (Management Science 2014) · https://www.newyorkfed.org/research/staff_reports/sr513.html · abstract only · only the non-fundamental residual of one-month reversal is significantly positive; a strategy aimed at it earns about three times the plain reversal, 1982-2009. → H-004
+- "Liquidity and Return Reversals" · Collin-Dufresne, Daniel · 2014 preliminary draft · https://business.columbia.edu/sites/default/files-efs/pubfiles/11568/str1.pdf · PDF opened (I was looking for the Da-Liu-Schaumburg paper; this is a different one) · daily residual reversal in the 100 largest firms with a half-life of about 2.4 days, earnings days removed; reversal read as payment for slow-moving capital. → doubt recorded in H-004
+- "Does Academic Research Destroy Stock Return Predictability?" · McLean, Pontiff · 2016, J. Finance · https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary · CFA Institute digest summary only · across 97 predictors, returns are about 26% lower out of sample and 58% lower after publication (0.582% a month in sample, 0.402% out of sample before publication, 0.264% after). → used in "why it might be gone" for all three
+
+### Could not read
+
+- McLean and Pontiff's own abstract: https://econpapers.repec.org/RePEc:bla:jfinan:v:71:y:2016:i:1:p:5-32 loaded but carries no abstract; the digest above was used instead.
+- Faber, "A Quantitative Approach to Tactical Asset Allocation" (10-month moving average): search returned only Scribd copies; not opened, not used.
+- Da, Liu, Schaumburg full paper: not opened; H-004 rests on the abstract, and its file says so.
+- Hartzmark and Solomon full paper: not opened; H-003 rests on the abstract plus the blog summary, and its file says so.
+
+### Dropped or needs data
+
+- Daily residual reversal in the 100 largest firms (Collin-Dufresne, Daniel) · dropped: daily full turnover at 20 bp a round trip; needs earnings dates to remove announcement days and market value to pick the 100 largest; the fund has neither.
+- Dividend month premium, long predicted payers / short other payers · dropped: two stock legs turning over monthly cost about as much as the 37 bp a month published gross premium, and stock borrow is not modelled. The SPY-hedged form (H-003) was written instead.
+- Dividend month premium restricted to firms that raised the dividend in the last year (86 bp a month in the blog's Table IX) · not written: testable with the fund's data, but it adds a second selection rule on top of H-003. If H-003 shows anything it can come back as its own ID; it must not be bolted on after seeing results.
+- Dividend run-up into the exact ex-date (hold only the days before the ex-day) · needs data: dividend announcement dates. The ex-date could be guessed from last year's, which is a different and weaker rule.
+- Post-earnings drift and any pre-earnings rule · needs data: earnings dates.
+- Index addition and deletion effects · needs data: index-membership history.
+- Overnight versus intraday returns · dropped without reading tonight: the backtest holds from open to open and cannot hold a night-only position.
+- Low-volatility stocks, 52-week-high momentum, turn-of-the-month in SPY · not read tonight, known from background only, so not written. Candidates for the next reading list.
+
+### Hypotheses written (second batch)
+
+- H-003 · Dividend month premium, hedged with SPY · written, held at stage idea
+- H-004 · Within-sector one-month reversal in large caps · written, held at stage idea
+- Both overlap candidates the first batch dropped (5, and 2-3). The first batch's reasons stand next to these files; a later run decides.

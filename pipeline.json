@@ -10,7 +10,7 @@
     "retiring",
     "retired"
   ],
-  "next_id": 3,
+  "next_id": 5,
   "strategies": [
     {
       "id": "H-001",
@@ -52,6 +52,42 @@
         "2026-12-31 idea written (ideas/H-002.md)",
         "2026-12-31 data: SPY is in the clean file 2010-01-04 to 2026-12-31; G1 passed on hash c98b3b5f",
         "2026-12-31 moved to backtest"
+      ]
+    },
+    {
+      "id": "H-003",
+      "name": "Dividend month premium, hedged with SPY",
+      "stage": "idea",
+      "owner": "IDEAS",
+      "inputs": [
+        "ideas/H-003.md"
+      ],
+      "output": "backtests/H-003/report.md",
+      "gate": "G1 data clean and hashed",
+      "status": "held: weekly cap used by H-001 and H-002; overlaps a candidate the first session dropped on costs; test window to be aligned before sending",
+      "failed_gates": 0,
+      "alloc": null,
+      "paper_start": null,
+      "history": [
+        "2026-12-31 idea written (ideas/H-003.md) by the scheduled RUN 1 session; added at stage idea with the owner's yes in chat, not sent to backtest"
+      ]
+    },
+    {
+      "id": "H-004",
+      "name": "Within-sector one-month reversal in large caps",
+      "stage": "idea",
+      "owner": "IDEAS",
+      "inputs": [
+        "ideas/H-004.md"
+      ],
+      "output": "backtests/H-004/report.md",
+      "gate": "G1 data clean and hashed",
+      "status": "held: weekly cap used; most exposed to survivor bias; overlaps a candidate the first session dropped; test window to be aligned before sending",
+      "failed_gates": 0,
+      "alloc": null,
+      "paper_start": null,
+      "history": [
+        "2026-12-31 idea written (ideas/H-004.md) by the scheduled RUN 1 session; added at stage idea with the owner's yes in chat, not sent to backtest"
       ]
     }
   ]
