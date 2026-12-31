@@ -1,6 +1,58 @@
 {
   "note": "One record per strategy: stage, owner, gate, next step. Only the PM edits this file.",
-  "stages": ["idea", "data", "backtest", "risk", "paper", "passed-paper", "retiring", "retired"],
-  "next_id": 1,
-  "strategies": []
+  "stages": [
+    "idea",
+    "data",
+    "backtest",
+    "risk",
+    "paper",
+    "passed-paper",
+    "retiring",
+    "retired"
+  ],
+  "next_id": 3,
+  "strategies": [
+    {
+      "id": "H-001",
+      "name": "ETF trend, 12-month time-series momentum, long/short",
+      "stage": "backtest",
+      "owner": "BACKTEST",
+      "inputs": [
+        "ideas/H-001.md",
+        "data/clean hash c98b3b5f"
+      ],
+      "output": "backtests/H-001/report.md",
+      "gate": "G2 out-of-sample holds after costs",
+      "status": "waiting for first test",
+      "failed_gates": 0,
+      "alloc": null,
+      "paper_start": null,
+      "history": [
+        "2026-12-31 idea written (ideas/H-001.md)",
+        "2026-12-31 data: all 39 traded ETFs and SHY are in the clean file through 2026-12-31 (XLRE from 2015-10-08, XLC from 2018-06-19, INDA from 2012-02-03); none is in jumps.csv; G1 passed on hash c98b3b5f",
+        "2026-12-31 moved to backtest"
+      ]
+    },
+    {
+      "id": "H-002",
+      "name": "Turn-of-month cash cycle in SPY",
+      "stage": "backtest",
+      "owner": "BACKTEST",
+      "inputs": [
+        "ideas/H-002.md",
+        "data/clean hash c98b3b5f"
+      ],
+      "output": "backtests/H-002/report.md",
+      "gate": "G2 out-of-sample holds after costs",
+      "status": "waiting for first test",
+      "failed_gates": 0,
+      "alloc": null,
+      "paper_start": null,
+      "history": [
+        "2026-12-31 idea written (ideas/H-002.md)",
+        "2026-12-31 data: SPY is in the clean file 2010-01-04 to 2026-12-31; G1 passed on hash c98b3b5f",
+        "2026-12-31 moved to backtest"
+      ]
+    }
+  ]
 }

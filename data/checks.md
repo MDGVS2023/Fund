@@ -10,7 +10,7 @@
 | Look-ahead in fields | 0 fields | PASS | only price, volume, dividend and split fields, each known at its own close. Any new field needs its public date and a lag |
 
 ## Output
-- data/clean/bars/*.parquet · hash `b6d46597`
+- data/clean/bars/*.parquet · hash `c98b3b5f`
 - 1648 tickers · 6,153,743 bars · 2010-01-04 to 2026-12-31
 - READY FOR backtest: yes
 
