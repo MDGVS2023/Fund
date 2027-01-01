@@ -68,17 +68,20 @@
       "stage": "idea",
       "owner": "IDEAS",
       "inputs": [
-        "ideas/H-003.md"
+        "ideas/H-003.md",
+        "data/checks/dividends-2026-12-31.md",
+        "data/clean hash ace96b6a"
       ],
       "output": "backtests/H-003/report.md",
       "gate": "G1 data clean and hashed",
-      "status": "held at stage idea, never tested. IDEAS review 2026-12-31: kept (one stock leg against a SPY short is a different cost case from the dropped long/short form); test window set before any test to in-sample 2012-2021, out-of-sample 2022-2026; a placebo basket added to the report. Not sent: this week's two sends were used on 2026-12-31. Before it is sent DATA must confirm that the dividends column is dated on the ex-dividend day and is on the same split basis as close. IDEAS would send it first in the week of 2027-01-04; the PM decides then.",
+      "status": "held at stage idea, never tested, not sent. DATA answered the two conditions on 2026-12-31 (T-20261231-DATA-005, data/checks/dividends-2026-12-31.md, hash ace96b6a): the dividends column is dated on the ex-dividend day for the bulk (day-0 overnight drop 0.94 to 0.98 of the yield, none on day -1 or +1; 7 company dividends of 2026 match published dates) and is split-adjusted like close in the bulk (median before/after ratio across 280 splits 1.0000, 77.5% within 0.8 to 1.25), not proven row by row. Exceptions on file: special and spin-off amounts sit in the column unflagged (74 rows with yield above 10%), 72 of 992 events with yield above 3% show less than half the drop, four candidate wrong-basis rows (BALL, FFIN, SLGN, PEGA). Before it is sent IDEAS must say, with a reason and before any test, whether the score D/P stands as written when D is a special dividend (the idea file accepts specials as noise in the predicted months; it was written before this check). Not sent: this week's two sends were used on 2026-12-31; the PM decides from Mon 2027-01-04. IDEAS fourth-batch review 2026-12-31: kept, unchanged.",
       "failed_gates": 0,
       "alloc": null,
       "paper_start": null,
       "history": [
         "2026-12-31 idea written (ideas/H-003.md) by the scheduled RUN 1 session; added at stage idea with the owner's yes in chat, not sent to backtest",
-        "2026-12-31 RUN 1, second cycle: IDEAS review (ideas/H-003.md, REVIEW 2026-12-31): kept, window aligned to 2012-2021 / 2022-2026, placebo added; PM opened the file; stage unchanged (idea, held); two questions on the dividends column open for DATA"
+        "2026-12-31 RUN 1, second cycle: IDEAS review (ideas/H-003.md, REVIEW 2026-12-31): kept, window aligned to 2012-2021 / 2022-2026, placebo added; PM opened the file; stage unchanged (idea, held); two questions on the dividends column open for DATA",
+        "2026-12-31 RUN 1, third cycle: DATA check of the dividends column (data/checks/dividends-2026-12-31.md): ex-day dating yes for the bulk, split basis yes in the bulk and not proven row by row, exceptions listed; PM opened the file and re-ran the day-0 slope itself (-0.955 for yield 0.5% to 10%, equal to DATA's); IDEAS appended REVIEW 2026-12-31, fourth batch (kept, unchanged); stage unchanged (idea, held, not sent)"
       ]
     },
     {
@@ -106,16 +109,19 @@
       "stage": "idea",
       "owner": "IDEAS",
       "inputs": [
-        "ideas/H-005.md"
+        "ideas/H-005.md",
+        "data/checks/dividends-2026-12-31.md",
+        "data/clean hash ace96b6a"
       ],
       "output": "backtests/H-005/report.md",
       "gate": "G1 data clean and hashed",
-      "status": "held at stage idea, never tested. Written 2026-12-31 from Harvey, Mazzoleni, Melone (read through a fetch tool's summary). Not sent: this week's two sends were used on 2026-12-31. The source trades daily; the monthly sign-only form is IDEAS's adaptation and no published test of it was read; the idea file says a fail is more likely than a pass. PM read it as a new idea and not H-002 returning: different mechanism, window and a direction that changes, no parameter from H-002's numbers. Before it is sent DATA must confirm that IEF's monthly distributions are in the dividends column (the signal uses adj_close of SPY and IEF).",
+      "status": "held at stage idea, never tested, not sent. Written 2026-12-31 from Harvey, Mazzoleni, Melone (read through a fetch tool's summary). The source trades daily; the monthly sign-only form is IDEAS's adaptation and no published test of it was read; the idea file says a fail is more likely than a pass. DATA answered the condition on 2026-12-31 (T-20261231-DATA-005, data/checks/dividends-2026-12-31.md, hash ace96b6a): IEF has 204 distribution rows, 12 in every year 2010 to 2026, and 10 rows of 2026 match the iShares page on date; SPY has 68 rows, 4 in every year; adj_close steps on those dates and on no other. SPY amounts and IEF rows before April 2026 were not compared with the issuer. Not sent: this week's two sends were used on 2026-12-31; the PM decides from Mon 2027-01-04.",
       "failed_gates": 0,
       "alloc": null,
       "paper_start": null,
       "history": [
-        "2026-12-31 idea written (ideas/H-005.md) in RUN 1, second cycle; PM opened the file, SPY and IEF are in data/universe.csv; added at stage idea, held, not sent to backtest"
+        "2026-12-31 idea written (ideas/H-005.md) in RUN 1, second cycle; PM opened the file, SPY and IEF are in data/universe.csv; added at stage idea, held, not sent to backtest",
+        "2026-12-31 RUN 1, third cycle: DATA confirmed IEF's monthly distributions and SPY's quarterly dividends are in the dividends column (data/checks/dividends-2026-12-31.md); PM recounted 204 and 68 rows itself; stage unchanged (idea, held, not sent)"
       ]
     }
   ]

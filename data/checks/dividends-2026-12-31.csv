@@ -1,0 +1,18 @@
+ticker,kind,file_date,file_amount,published_date,published_date_type,published_amount,date_match,amount_match,source,how_read
+AAPL,large cap,2026-11-12,0.27,2026-11-12,record date (company); ex-date (third party),0.27,yes,yes,apple.com newsroom release 2026-11-02; stockevents.app,WebFetch summary
+KO,large cap,2026-12-01,0.53,2026-12-01,record date,0.53,yes (record date),yes,investors.coca-colacompany.com release 2026-10-15,WebFetch summary
+JNJ,large cap,2026-11-24,1.34,2026-11-24,ex-dividend date,1.34,yes,yes,jnj.com release 2026-10-13,WebFetch summary
+XOM,large cap,2026-11-16,1.07,2026-11-16,record date,1.07,yes (record date),yes,investor.exxonmobil.com 3Q26 results release 2026-10-30,WebFetch summary
+O,REIT monthly,2026-12-31,0.275,2026-12-31,record date,0.2745,yes (record date),rounded to 3 decimals,Realty Income release 2026-12-08 (copy on finviz.com),WebFetch summary
+WDFC,small cap,2026-10-19,1.02,2026-10-19,record date,1.02,yes (record date),yes,WD-40 release (Business Wire copy on morningstar.com),WebFetch summary
+TSM,foreign ADR,2026-12-10,1.06,2026-12-10,ADR record date and ex-dividend date,~1.08,yes,differs by 0.02 (published figure approximate),investor.tsmc.com 2Q26 dividend page,WebFetch summary
+IEF,bond ETF,2026-12-18,0.334,2026-12-18,ex-date,0.333914,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-12-01,0.306,2026-12-01,ex-date,0.305785,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-11-02,0.311,2026-11-02,ex-date,0.311466,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-10-01,0.307,2026-10-01,ex-date,0.306924,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-09-01,0.332,2026-09-01,ex-date,0.332044,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-08-03,0.318,2026-08-03,ex-date,0.317549,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-07-01,0.311,2026-07-01,ex-date,0.311059,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-06-01,0.317,2026-06-01,ex-date,0.317197,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-05-01,0.312,2026-05-01,ex-date,0.312472,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
+IEF,bond ETF,2026-04-01,0.317,2026-04-01,ex-date,0.317166,yes,rounded to 3 decimals,ishares.com IEF product page,WebFetch summary
