@@ -1,0 +1,16 @@
+Part 1 · gate G1 · load_bars(verify=True) finished without error
+data hash (manifest_hash)        : ace96b6a
+month files in MANIFEST.json     : 204
+tickers (bars.ticker.nunique())  : 1648
+bars (len(bars))                 : 6,153,743
+first date (bars.date.min())     : 2010-01-04
+last date (bars.date.max())      : 2026-12-31
+duplicate (ticker, date) rows    : 0
+
+compare with data/checks.md (values typed from that file):
+  hash     expected ace96b6a     got ace96b6a     MATCH
+  tickers  expected 1648         got 1648         MATCH
+  bars     expected 6153743      got 6153743      MATCH
+  first    expected 2010-01-04   got 2010-01-04   MATCH
+  last     expected 2026-12-31   got 2026-12-31   MATCH
+all match: True
